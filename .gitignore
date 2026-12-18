@@ -1,0 +1,28 @@
+# Nunca vão para o Git: o certificado, o cadastro e as notas da empresa.
+certificado/*
+!certificado/LEIA-ME.md
+empresa.json
+notas/*
+!notas/.gitkeep
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+node_modules/
+.DS_Store
+
+# Protecao extra: outros segredos, bancos, backups, notas e planilhas
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+backups/
+*.xml
+*.pdf
+*.xls
+*.xlsx
+*.csv
+.claude/settings.local.json
